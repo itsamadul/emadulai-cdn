@@ -1,0 +1,9 @@
+{
+  "name": "EmadulAi CDN",
+  "version": "1.0.0",
+  "assets": [
+    "json/svg-icons.json",
+    "css/style.css",
+    "js/main.js"
+  ]
+}
